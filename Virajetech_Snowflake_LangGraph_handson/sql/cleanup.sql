@@ -1,0 +1,4 @@
+-- Cleanup after class. This deletes the hands-on database.
+DROP DATABASE IF EXISTS ECOMMERCE_DB;
+DROP ROLE IF EXISTS ECOM_READER;
+ALTER WAREHOUSE COMPUTE_WH SUSPEND;

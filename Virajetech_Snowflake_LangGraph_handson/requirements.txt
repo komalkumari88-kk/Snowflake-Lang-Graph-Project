@@ -1,0 +1,10 @@
+streamlit==1.68.0
+langgraph==1.3.3
+langchain-core==1.9.5
+langchain-groq==1.2.1
+groq==1.7.0
+snowflake-connector-python==5.4.0
+python-dotenv==1.2.4
+pytest
+pytest-cov
+ruff
